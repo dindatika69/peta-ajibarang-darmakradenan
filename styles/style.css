@@ -349,6 +349,49 @@ body {
   text-align: center;
 }
 
+/* ===== BERITA SECTION ===== */
+.berita-section {
+  width: 100%;
+  max-width: 1100px;
+}
+
+.berita-item {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 15px;
+}
+
+.berita-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.berita-item h5 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: var(--primary);
+}
+
+.berita-item p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.berita-item span {
+  font-size: 12px;
+  color: #888;
+}
+
+.berita-selengkapnya {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: var(--secondary);
+  font-weight: bold;
+  text-decoration: none;
+}
+
 /* ===== FOOTER ===== */
 footer {
   background: var(--primary);
@@ -358,7 +401,35 @@ footer {
   font-size: 14px;
 }
 
-/* ===== RESPONSIVE TABLET ===== */
+/* ===== RESPONSIVE ===== */
+@media (min-width: 1201px) {
+  .berita-section {
+    position: fixed;
+    top: 100px;
+    right: 20px;
+    width: 20%;
+    max-width: 300px;
+    background: linear-gradient(135deg, #ffffff, #f0f6f2);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    z-index: 999;
+  }
+
+  .section:not(.berita-section) {
+    width: 80%;
+    margin-left: auto;
+    margin-right: 20%; /* Adjust for sidebar width */
+    padding-right: 40px; /* Add some padding to the right */
+  }
+}
+
+@media (max-width: 1200px) {
+  .berita-section {
+    display: block; /* Show as a normal section */
+  }
+}
+
 @media (max-width: 1024px) {
   .navbar {
     padding: 14px 30px;
