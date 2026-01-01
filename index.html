@@ -304,7 +304,7 @@
             legend: {
               display: false,
             },
-          ],
+          },
         },
       });
 
@@ -324,6 +324,17 @@
         options: {
           responsive: true,
         },
+      });
+
+      // Berita Section/Sidebar visibility
+      window.addEventListener("scroll", function () {
+        const beritaSection = document.querySelector(".berita-section");
+        const heroSection = document.querySelector(".hero");
+        if (window.scrollY > heroSection.offsetHeight) {
+          beritaSection.style.display = "block";
+        } else {
+          beritaSection.style.display = "none";
+        }
       });
     </script>
   </body>

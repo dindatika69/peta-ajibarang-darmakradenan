@@ -351,8 +351,7 @@ body {
 
 /* ===== BERITA SECTION ===== */
 .berita-section {
-  width: 100%;
-  max-width: 1100px;
+  display: none; /* Initially hidden */
 }
 
 .berita-item {
