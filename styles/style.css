@@ -413,6 +413,8 @@ footer {
     border-radius: 20px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
     z-index: 999;
+    overflow-y: auto; /* Enable vertical scrolling */
+    max-height: calc(100vh - 120px); /* Limit height to viewport minus header/footer */
   }
 
   .section:not(.berita-section) {
@@ -682,6 +684,11 @@ footer {
   .map {
     height: 300px;
     border-radius: 15px;
+  }
+
+  .tentang-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
   }
 
   .tentang-highlight {
