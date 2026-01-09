@@ -304,6 +304,33 @@ body {
   margin-bottom: 10px;
 }
 
+/* ===== BUTTON PETA ===== */
+.btn-peta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+  padding: 14px 28px;
+  background: linear-gradient(135deg, var(--primary), #3d6b54);
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(47, 79, 62, 0.35);
+}
+
+.btn-peta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(47, 79, 62, 0.45);
+  background: linear-gradient(135deg, #3d6b54, var(--primary));
+}
+
+.btn-peta i {
+  font-size: 18px;
+}
+
 /* ===== MAP ===== */
 .map {
   height: 440px;
